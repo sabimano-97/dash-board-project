@@ -1,0 +1,225 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: #E7EBF6;
+  color: #0071BB;
+}
+
+/* ---------------- HEADER (WHITE) ---------------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: white;    /* HEADER REMAINS WHITE */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO / HEADING NAME IN BLUE */
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  color: #0071BB;
+}
+
+/* RIGHT-SIDE NAV LINKS IN BLUE */
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #0071BB;          /* BLUE TEXT */
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #32B0D4;          /* LIGHT BLUE HOVER */
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 80px 40px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-family: 'Cursive', sans-serif;
+}
+
+.search-box {
+  width: 50%;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.search-box input {
+  width: 70%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(to right, #0071BB, #32B0D4);
+  color: white;
+  cursor: pointer;
+}
+
+/* ---------------- QUICK LINKS ---------------- */
+.quick-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 40px 0 20px 0;
+}
+
+.quick-links div {
+  background: linear-gradient(to right, #0071BB, #32B0D4);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 120px;
+  text-align: center;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.quick-links div:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------------- CONTENT ---------------- */
+.content {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 40px 40px 40px;
+  flex-wrap: wrap;
+}
+
+.documents {
+  flex: 0 0 65%;
+}
+
+/* DOCUMENTS TITLE BLUE */
+.documents h2 {
+  margin-bottom: 15px;
+  color: #0071BB;
+}
+
+/* SEARCH BOX UNDER DOCUMENTS */
+.doc-search input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #ccc;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.doc-search input:focus {
+  border-color: #0071BB;
+  /* box-shadow: 0 0 5px #0071BB; */
+  outline: none;
+}
+
+/* DOCUMENT BUTTON GRID */
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.doc-grid div {
+  background: linear-gradient(to right, #0071BB, #32B0D4);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.doc-grid div:hover {
+  background: linear-gradient(to right, #005A99, #2699BF);
+}
+
+/* ---------------- CALENDAR ---------------- */
+.calendar {
+  flex: 0 0 30%;
+  margin-top: 20px;
+}
+
+.calendar h2,
+mat-card-title {
+  color: #0071BB !important;   /* BLUE CALENDAR TITLE */
+}
+
+mat-card {
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 900px) {
+  .content {
+      flex-direction: column;
+  }
+  .documents, .calendar {
+      flex: 1 1 100%;
+  }
+  .hero h1 {
+      font-size: 36px;
+  }
+  .search-box input {
+      width: 100%;
+  }
+}
+
+/* HEADER BUTTONS (Employee Center, Logout) */
+header .header-btn {
+  background: linear-gradient(to right, #0071BB, #32B0D4);
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+  margin-left: 25px;  
+}
+
+header .header-btn:hover {
+  background: #005A99;
+}
+

@@ -1,0 +1,70 @@
+/* GLOBAL SCROLL FIX & CLEAN RESET */
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;  /* removes horizontal scrollbar */
+    font-family: Arial, sans-serif;
+  }
+  
+  /* PAGE BACKGROUND LIKE YOUR LOGIN PAGE */
+  .page {
+    background: #E7EBF6;
+    width: 100%;
+    height: 100vh;
+    max-width: 100%;      /* prevent overflow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* WHITE CENTER CARD */
+  .main-card {
+    background: white;
+    width: 450px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  /* TITLE */
+  .main-card .title {
+    color: #0071BB;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 700;
+  }
+  
+  /* BUTTON ROW */
+  .btn-row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  /* spacing between buttons */
+  }
+  
+  /* GRADIENT BUTTONS */
+  .gradient-btn {
+    background: linear-gradient(to right, #0071BB, #32B0D4);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    transition: 0.2s;
+  }
+  
+  /* HOVER EFFECT */
+  .gradient-btn:hover {
+    background: linear-gradient(to right, #005A99, #2699BF);
+    transform: translateY(-2px);
+  }
+  

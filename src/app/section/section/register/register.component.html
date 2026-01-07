@@ -1,0 +1,62 @@
+<div class="container">
+    <div class="form-box">
+        <h2> {{isEdit? 'Update Employee Profile' : 'Employee Registration Form'}} </h2>
+
+        <form [formGroup]="empData">
+
+            <div class="row">
+                <div class="col">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Employee Name" formControlName="name">
+                </div>
+
+                <div class="col">
+                    <label>Employee ID</label>
+                    <input type="text" placeholder="Employee ID" formControlName="employeeId">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <label>Job Title</label>
+                    <input type="text" placeholder="Job Title" formControlName="jobTitle">
+                </div>
+
+                <div class="col">
+                    <label>Department</label>
+                    <input type="text" placeholder="Department" formControlName="department">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <label>Date of Joining</label>
+                    <input type="date" formControlName="dateOfJoining">
+                </div>
+
+                <div class="col">
+                    <label>Mobile</label>
+                    <input type="text" formControlName="mobile">
+                </div>
+            </div>
+
+            <label>Email</label>
+            <input type="email" placeholder="Email Address" formControlName="email">
+
+            <div class="row">
+                <div class="col">
+                    <label>Username</label>
+                    <input type="text" placeholder="Username" formControlName="username">
+                </div>
+
+                <div class="col">
+                    <label>Password</label>
+                    <input type="password" placeholder="Password" formControlName="password">
+                </div>
+            </div>
+
+            <button type="submit" class="btn" (click)="submit()">{{isEdit?'UPDATE':'SUBMIT'}}</button>
+
+        </form>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "name": "Sabi",
+      "employeeId": "007",
+      "jobTitle": "Auditor",
+      "department": "Logistic",
+      "dateOfJoining": "2020-01-01",
+      "username": "sabi",
+      "password": "0000",
+      "email": "manoharan@1997@yg.com",
+      "mobile": "9489318443",
+      "id": "10dc",
+      "roll": "admin"
+    },
+    {
+      "name": "Ansan Biju",
+
+      "employeeId": "003",
+      "jobTitle": "Engineer",
+      "department": "Civil",
+      "dateOfJoining": "2025-12-01",
+      "username": "biju",
+      "password": "0000",
+      "email": "pichumani@mani.com",
+      "mobile": "8870538855",
+      "id": "00c6"
+    }
+  ]
+}

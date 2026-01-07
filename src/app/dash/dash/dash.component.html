@@ -1,0 +1,57 @@
+<header>
+    <div class="logo">Ubisoft</div>
+    <nav>
+        <button class="header-btn" *ngIf="currentUser?.roll === 'admin'" (click)="admin()">Employee Center</button>
+        <a href="#">Home</a>
+        <a href="#">Business Resources</a>
+        <a href="#">Company & Market News</a>
+        <a href="#">Center & Procedures</a>
+        <a href="#">IT Helpdesk</a>
+        <a href="#">SOPs</a>
+        <button class="header-btn" (click)="logout()">logout</button>
+
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome, {{currentUser.name}}</h1>
+    <div class="search-box">
+        <input type="text" placeholder="Search Forms & Templates">
+        <button>Search</button>
+    </div>
+</section>
+
+<div class="quick-links">
+    <div>Time Sheets</div>
+    <div>Time Off</div>
+    <div>Expenses</div>
+    <div>Holidays</div>
+    <div>Benefits</div>
+    <div>Directory</div>
+    <div>Products</div>
+</div>
+
+<div class="content">
+    <div class="documents">
+        <h2>Documents</h2>
+        <div class="doc-search">
+            <input type="text" placeholder="Search Forms & Templates">
+        </div>
+        <div class="doc-grid">
+            <div>Request Forms</div>
+            <div>Applications</div>
+            <div>Templates</div>
+            <div>Projects</div>
+            <div>Employee Handbook</div>
+            <div>Policies</div>
+            <div>Marketing Collateral</div>
+        </div>
+    </div>
+
+    <div class="calendar">
+        <mat-card>
+            <mat-card-title>Monthly Calendar</mat-card-title>
+            <mat-calendar [(selected)]="selectedDate"></mat-calendar>
+        </mat-card>
+    </div>
+</div>

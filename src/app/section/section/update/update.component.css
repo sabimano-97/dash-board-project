@@ -1,0 +1,86 @@
+/* Main container */
+.employee-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+
+.employee-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table */
+.employee-table {
+    width: 100%;
+    border-collapse: separate;    /* Needed for spacing */
+    border-spacing: 4px;          /* Small gap between TD/TH */
+}
+
+/* Table Header */
+.employee-table th {
+    background: #1e73ff;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: left !important;   /* FINAL FIX */
+}
+
+/* Table Cells */
+.employee-table td {
+    background: #ffffff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid #e5e5e5;      /* light border */
+    font-size: 14px;
+    color: #222;
+    text-align: left !important;    /* FINAL FIX */
+}
+
+/* Hover Effect */
+.employee-table tr:hover td {
+    background: #eef4ff;
+}
+
+/* Action Buttons */
+.actions {
+    text-align: left !important;   /* Align buttons left */
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 7px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+/* Edit button */
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #3d8a40;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
